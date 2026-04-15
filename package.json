@@ -1,0 +1,23 @@
+{
+  "name": "pw_mar15",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test_demo": "cross-env ENV_FILE=demo npx playwright test tests/pimAdd.spec.js --project=chromium --headed",
+    "test_qa": "cross-env ENV_FILE=qa npx playwright test tests/orangeHRM.spec.js --project=chromium --headed"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0"
+  },
+  "dependencies": {
+    "cross-env": "^10.1.0",
+    "crypto-js": "^4.2.0",
+    "dotenv": "^17.3.1",
+    "xmlbuilder": "^15.1.1"
+  }
+}
