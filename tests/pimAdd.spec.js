@@ -9,6 +9,7 @@ test('add employee to pim', async({page,loginPage,commonUtils,pimPage})=>{
     await loginPage.login(decryptedUsername, decryptedPassword);
     await pimPage.gotoPimPage();
     await pimPage.addEmployee();
-    await pimPage.fillEmployeeDetails(addEmployeeData.firstName,addEmployeeData.lastName);
-    await expect(pimPage.employeeName).toHaveText(`${addEmployeeData.firstName} ${addEmployeeData.lastName}`,{ timeout: 30000 });
+    const firstName = addEmployeeData.firstName + new Date().getTime();
+    await pimPage.fillEmployeeDetails(firstName,addEmployeeData.lastName);
+    await expect(pimPage.employeeName).toHaveText(`${firstName} ${addEmployeeData.lastName}`,{ timeout: 30000 });
 })

@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test_demo": "cross-env ENV_FILE=demo npx playwright test tests/pimAdd.spec.js --project=chromium --headed",
+    "test_demo": "cross-env ENV_FILE=demo npx playwright test tests/pimAdd.spec.js --project=chromium",
     "test_qa": "cross-env ENV_FILE=qa npx playwright test tests/orangeHRM.spec.js --project=chromium --headed"
   },
   "keywords": [],
